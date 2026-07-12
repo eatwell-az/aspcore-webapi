@@ -49,7 +49,7 @@ namespace NZWalks.API.Controllers
                 return NotFound();
             }
 
-            return Ok(mapper.Map<RegionDto>(regionDomain);
+            return Ok(mapper.Map<RegionDto>(regionDomain));
         }
 
         // POST To Create a new Region
@@ -104,7 +104,7 @@ namespace NZWalks.API.Controllers
                 return NotFound();
             }
 
-            return Ok(mapper.Map<RegionDto>(regionDomainModel););
+            return Ok(mapper.Map<RegionDto>(regionDomainModel));
         }
     }
 }
