@@ -45,6 +45,9 @@ namespace NZWalks.API.Controllers
             var walksDomainModel = await walkRepository.GetAllAsync(filterOn, filterQuery, sortBy, isAcending ?? true, 
                 pageNumber, pageSize);
 
+            // Create an exception
+            throw new Exception("This is a custom exception for testing purposes.");
+
             // Map domain model to DTO
             return Ok(mapper.Map<List<WalkDto>>(walksDomainModel));
         }
